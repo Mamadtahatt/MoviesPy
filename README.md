@@ -106,9 +106,9 @@ Episode: `id`، `title`، `description`، `duration`، `image`، `sources`
 ### Genre / Country
 Genre: `id`، `title` — Country: `id`، `title`، `image`
 
-## خطاها
+## مدیریت خطاها
 
-اگه همه سرورها جواب ندن، `MoviesPyError` پرتاب می‌شه:
+اگه همه سرورها جواب ندن، `MoviesPyError` میگیری:
 
 ```python
 from moviespy import MoviesPyClient, MoviesPyError
@@ -136,7 +136,7 @@ python test_moviespy.py
 
 پنج فیلم اول رو با لینک‌های کیفیت‌هاشون چاپ می‌کنه.
 
-## نیازمندی
+## پیش‌نیاز ها
 
 پایتون 3.10 به بالا. هیچ پکیج اضافه‌ای لازم نیست.
 
