@@ -40,7 +40,7 @@ async def main():
 asyncio.run(main())
 ```
 
-همه متدهای نسخه sync توی نسخه async هم هستن، فقط با `await` صدا زده می‌شن.
+> **Note:** همه متدهای نسخه sync توی نسخه async هم هستن.
 
 ## متدها
 
